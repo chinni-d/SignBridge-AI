@@ -1,0 +1,3 @@
+[submodule "WLASL-Sign-Language-Recognition"]
+	path = WLASL-Sign-Language-Recognition
+	url = https://github.com/andreewaziz/WLASL-Sign-Language-Recognetion.git
